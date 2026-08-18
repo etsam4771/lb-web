@@ -43,6 +43,7 @@ const footerColumns = [
       { label: "Terms & Conditions", href: "/terms" },
       { label: "Privacy Policy", href: "/privacy" },
       { label: "Community Guidelines", href: "/guidelines" },
+      { label: "Child Safety Standards", href: "/child-safety" },
     ],
   },
 ];

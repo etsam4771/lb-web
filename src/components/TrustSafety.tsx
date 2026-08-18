@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Reveal } from "@/components/ui/Reveal";
 import {
@@ -68,6 +69,15 @@ export function TrustSafety() {
                 information before making your decision. Discuss the work,
                 pricing, and expectations directly with the worker.
               </div>
+            </Reveal>
+            <Reveal delay={200}>
+              <Link
+                href="/child-safety"
+                className="mt-5 inline-flex items-center gap-2 rounded-full border border-brand-200 bg-brand-50 px-5 py-2.5 text-sm font-bold text-brand-700 transition-colors hover:bg-brand-100"
+              >
+                <ShieldIcon width={16} height={16} />
+                Child Safety Standards
+              </Link>
             </Reveal>
           </div>
 
